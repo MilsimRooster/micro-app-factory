@@ -1,0 +1,12 @@
+{
+  "name": "Launch Readiness Quiz",
+  "app_type": "quiz",
+  "description": "A tiny quiz that helps decide whether an idea is ready to build.",
+  "audience": "builders choosing between several small app ideas",
+  "features": [
+    "clarity check",
+    "usefulness check",
+    "scope check"
+  ],
+  "style": "sharp, practical, optimistic"
+}

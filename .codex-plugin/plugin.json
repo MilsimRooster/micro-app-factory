@@ -1,0 +1,36 @@
+{
+  "name": "micro-app-factory",
+  "version": "0.1.0",
+  "description": "Turn rough ideas into portable static micro-apps with gated build approval, deterministic QA, and shareable build receipts.",
+  "author": {
+    "name": "Milsim Rooster"
+  },
+  "homepage": "https://github.com/MilsimRooster/micro-app-factory",
+  "repository": "https://github.com/MilsimRooster/micro-app-factory",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "skills",
+    "static-apps",
+    "micro-apps",
+    "idea-to-prototype",
+    "qa",
+    "build-receipts"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Micro App Factory",
+    "shortDescription": "Build portable static micro-apps from ideas with QA and receipts.",
+    "longDescription": "Micro App Factory helps Codex refine or generate a small app idea, wait for an explicit Build it approval, create a static HTML/CSS/JS app package, run deterministic QA, and produce a shareable build receipt.",
+    "developerName": "Milsim Rooster",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use Micro App Factory to generate three tiny static app ideas, then wait for me to pick one before building.",
+      "Use Micro App Factory to turn this idea into a portable static app: "
+    ]
+  }
+}

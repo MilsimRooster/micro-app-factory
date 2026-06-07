@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Track a simple writing habit without sign-in, setup, or a backend.">
+  <title>Writer Habit Tracker</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-app-type="utility">
+  <main class="app-shell">
+    <section class="hero" aria-labelledby="app-title">
+      <div>
+        <p class="app-type">utility</p>
+        <h1 id="app-title">Writer Habit Tracker</h1>
+        <p class="lede">Track a simple writing habit without sign-in, setup, or a backend.</p>
+      </div>
+      <div class="status-panel" aria-live="polite">
+        <span class="status-label">Audience</span>
+        <strong>writers who want a tiny local streak helper</strong>
+      </div>
+    </section>
+    <section class="workspace" aria-label="Writer Habit Tracker workspace">
+      <div class="controls">
+  <label for="taskInput">What do you want to track?</label>
+  <input id="taskInput" value="daily writing check-in">
+</div>
+<div class="action-row">
+  <button id="completeTask">Mark done</button>
+  <button class="secondary" id="clearTask">Clear</button>
+</div>
+<div class="result">
+  <span class="status-label">Progress</span>
+  <div class="metric"><span id="completedCount">0</span></div>
+  <p id="statusText">Nothing marked yet.</p>
+</div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+
+

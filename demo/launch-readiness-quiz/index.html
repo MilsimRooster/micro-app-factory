@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A tiny quiz that helps decide whether an idea is ready to build.">
+  <title>Launch Readiness Quiz</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-app-type="quiz">
+  <main class="app-shell">
+    <section class="hero" aria-labelledby="app-title">
+      <div>
+        <p class="app-type">quiz</p>
+        <h1 id="app-title">Launch Readiness Quiz</h1>
+        <p class="lede">A tiny quiz that helps decide whether an idea is ready to build.</p>
+      </div>
+      <div class="status-panel" aria-live="polite">
+        <span class="status-label">Audience</span>
+        <strong>builders choosing between several small app ideas</strong>
+      </div>
+    </section>
+    <section class="workspace" aria-label="Launch Readiness Quiz workspace">
+      <div class="quiz-options" id="quiz">
+  <p class="eyebrow">Question <span id="questionNumber">1</span> of 3</p>
+  <h2 id="questionText">Loading question...</h2>
+  <div class="quiz-options" id="answers"></div>
+  <button class="secondary" id="restartQuiz" hidden>Restart</button>
+  <div class="result" id="result" hidden></div>
+</div>
+    </section>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+
+

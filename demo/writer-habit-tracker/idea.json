@@ -1,0 +1,12 @@
+{
+  "name": "Writer Habit Tracker",
+  "app_type": "utility",
+  "description": "Track a simple writing habit without sign-in, setup, or a backend.",
+  "audience": "writers who want a tiny local streak helper",
+  "features": [
+    "daily writing check-in",
+    "local progress count",
+    "one-click reset"
+  ],
+  "style": "calm, focused, bright, high contrast"
+}
