@@ -1,6 +1,6 @@
-# Micro App Factory
+# micro-app-factory
 
-Micro App Factory is a Codex plugin for turning a rough idea, or a generated idea, into a portable static micro-app with deterministic QA and a shareable build receipt.
+micro-app-factory is a Codex plugin for turning a rough idea, or a generated idea, into a portable static micro-app with deterministic QA and a shareable build receipt.
 
 It is intentionally static-first: no accounts, no database, no deployment provider, and no framework required for the first useful version.
 

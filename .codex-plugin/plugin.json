@@ -19,9 +19,9 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Micro App Factory",
+    "displayName": "micro-app-factory",
     "shortDescription": "Build portable static micro-apps from ideas with QA and receipts.",
-    "longDescription": "Micro App Factory helps Codex refine or generate a small app idea, wait for an explicit Build it approval, create a static HTML/CSS/JS app package, run deterministic QA, and produce a shareable build receipt.",
+    "longDescription": "micro-app-factory helps Codex refine or generate a small app idea, wait for an explicit Build it approval, create a static HTML/CSS/JS app package, run deterministic QA, and produce a shareable build receipt.",
     "developerName": "Milsim Rooster",
     "category": "Developer Tools",
     "capabilities": [

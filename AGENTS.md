@@ -1,4 +1,4 @@
-# Micro App Factory Agent Guide
+# micro-app-factory Agent Guide
 
 ## Project Shape
 
@@ -30,4 +30,3 @@ python C:\Users\KDLEA\.codex\skills\.system\skill-creator\scripts\quick_validate
 - Keep `SKILL.md` focused; move details into `references/` when they grow.
 - Treat QA reports and build receipts as first-class output.
 - Do not claim a generated app is deployed unless an actual deploy command or plugin returns a URL.
-

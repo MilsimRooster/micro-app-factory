@@ -3,7 +3,7 @@ name: micro-app-factory
 description: Use when the user wants to generate, refine, build, QA, or package a tiny static browser app from a rough idea or from scratch. Static-first workflow for utilities, quizzes, calculators, content tools, tiny games, and lightweight landing/info apps; waits for explicit "Build it" approval before creating files.
 ---
 
-# Micro App Factory
+# micro-app-factory
 
 Turn rough ideas into portable static micro-apps with a gated workflow, deterministic QA, and a shareable build receipt.
 
@@ -71,4 +71,3 @@ Use only plain JSON values. If a field is missing, choose a conservative default
 - Store temporary state in `localStorage` only when it helps the micro-app work without a backend.
 - Keep generated code readable and dependency-free.
 - The QA report and receipt are part of the deliverable.
-
